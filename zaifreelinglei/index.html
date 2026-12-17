@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>free另类_另类独立文化社区_非主流生活方式与青年表达</title>
+<meta name="description" content="free另类是一个关于另类独立文化、非主流生活方式与青年自我表达的线上社区，提供先锋视觉、独立音乐、另类穿搭与城市亚文化深度内容。">
+<meta name="keywords" content="free另类,另类文化,独立音乐,亚文化,先锋视觉,另类穿搭,青年表达">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="free另类_另类独立文化社区_非主流生活方式与青年表达">
+<meta property="og:description" content="free另类聚焦另类文化、独立音乐与先锋视觉，记录非主流生活方式和青年自我表达。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3d7a;
+  --brand-2:#2f6fd6;
+  --accent:#f2b23e;
+  --accent-2:#e2562b;
+  --ink:#16203a;
+  --ink-soft:#3c4a68;
+  --paper:#f4f6fb;
+  --paper-2:#ffffff;
+  --line:#dbe2f0;
+  --shadow:0 10px 30px rgba(31,61,122,.12);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.5px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink);
+  font-size:.95rem;font-weight:500;text-decoration:none;transition:.2s;
+}
+nav.main a:hover{background:#e6ecfa;color:var(--brand)}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  width:44px;height:40px;border-radius:10px;cursor:pointer;font-size:1.1rem;
+  align-items:center;justify-content:center;
+}
+.burger:focus-visible{outline:3px solid var(--accent)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f3d7a 0%,#2f6fd6 55%,#5aa0e6 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 30% 30%,rgba(242,178,62,.35),transparent 60%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 4.5rem;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:1.05rem;color:#e2eafb;max-width:36rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{background:#ffc55a;color:#2a1c00;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff;text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 25px 50px rgba(9,20,50,.4);transform:rotate(-1.5deg)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.6rem}
+.hero-tags span{
+  font-size:.78rem;background:rgba(255,255,255,.16);padding:.25rem .7rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.3);
+}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:-2.2rem auto 0;position:relative;z-index:2}
+.stat{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .5rem;color:var(--brand)}
+.sec-head p{margin:0;color:var(--ink-soft);max-width:46rem}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;color:var(--accent-2);
+  text-transform:uppercase;margin-bottom:.3rem;
+}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--paper-2);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem 1rem}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.92rem;width:13rem;color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;cursor:pointer;font-size:.86rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+.filter-note{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem}
+.empty{display:none;text-align:center;padding:2rem;color:var(--ink-soft);background:var(--paper-2);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6d4f0}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(22,32,58,.82);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45;color:var(--brand)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{font-size:.78rem;color:#8894ad;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:transparent;color:var(--ink-soft);
+  font-size:.78rem;padding:.32rem .7rem;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fde4d8;border-color:var(--accent-2);color:#a5340f}
+.mini.saved{background:#e3ecfb;border-color:var(--brand);color:var(--brand)}
+
+/* editorial two-column */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.split h3{color:var(--brand);margin-top:1.4rem;font-size:1.1rem}
+.split p{color:var(--ink-soft);margin:.4rem 0 0}
+.split ul{padding-left:1.2rem;color:var(--ink-soft);margin:.6rem 0 0}
+.split li{margin-bottom:.35rem}
+
+/* quotes / voices */
+.voices{background:var(--brand);color:#eaf1ff;position:relative;overflow:hidden}
+.voices::before{
+  content:"";position:absolute;inset:-30% -10% auto auto;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,178,62,.28),transparent 62%);
+}
+.voices h2{color:#fff}
+.voices .sec-head p{color:#c9d8f6}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;position:relative;z-index:1}
+.voice{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;
+}
+.voice blockquote{margin:0;font-size:.96rem;line-height:1.8;color:#eaf1ff}
+.voice .who{display:flex;align-items:center;gap:.7rem;font-size:.85rem;color:#b9cdfa}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#2a1c00;display:grid;place-items:center;font-weight:700}
+.voice-actions{display:flex;gap:.5rem;margin-top:.2rem}
+.vmini{
+  border:1px solid rgba(255,255,255,.35);background:transparent;color:#eaf1ff;font-size:.78rem;
+  padding:.3rem .7rem;border-radius:999px;cursor:pointer;font-family:inherit;
+}
+.vmini:hover{background:rgba(255,255,255,.16)}
+.vmini.liked{background:var(--accent);color:#2a1c00;border-color:var(--accent)}
+
+/* knowledge table-ish */
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.topic{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  border-left:5px solid var(--accent);
+}
+.topic h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand)}
+.topic p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:#c8d6f2;display:block;margin-bottom:.3rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq details{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  padding:0 1.1rem;transition:.2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(47,111,214,.12)}
+.faq summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;font-size:.98rem;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,#16203a,#1f3d7a);color:#eaf1ff;border-radius:24px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem}
+.cta-band p{color:#c3d3f2;margin:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1;min-width:12rem;padding:.8rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.form-row input::placeholder{color:#a9bce0}
+.form-row input:focus{outline:3px solid var(--accent);outline-offset:1px}
+.form-msg{font-size:.84rem;color:var(--accent);margin-top:.6rem;min-height:1.2em}
+
+/* footer */
+footer.site{background:#0f1830;color:#b9c6e0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;margin:0 0 .7rem;font-size:.95rem;letter-spacing:.5px}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.4rem;font-size:.88rem}
+.foot-grid a{color:#b9c6e0}
+.foot-grid a:hover{color:var(--accent)}
+.foot-logo{font-weight:800;font-size:1.2rem;color:#fff;display:flex;align-items:center;gap:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top + toast */
+#topBtn{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-2);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16203a;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem}
+  .hero-figure{transform:none;max-width:560px}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper-2);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6rem;gap:.2rem}
+  nav.main a{padding:.7rem 1rem;border-radius:8px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.6rem 0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem;border-radius:18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="dot"></span>
+      <span>free另类<small>FREE ALTERNATIVE</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#scene">文化现场</a></li>
+        <li><a href="#voices">表达者</a></li>
+        <li><a href="#topics">知识地图</a></li>
+        <li><a href="#join">加入指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="hero-tags">
+          <span>另类文化观察</span><span>独立创作</span><span>青年表达</span>
+        </div>
+        <h1 id="heroTitle">在 <em>free另类</em> 里，找到属于这一代人的另一种可能</h1>
+        <p>free另类是一个面向独立创作者与文化观察者的线上社区，我们持续记录另类文化现场、独立音乐现场、先锋视觉实验与非主流生活方式，用真实的故事替代刻板标签，让每一个不肯被归类的想法都能被看见。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#scene">进入文化现场</a>
+          <a class="btn btn-ghost" href="#join">查看加入方式</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70"
+             alt="夜晚的城市天台，一群年轻人围坐分享独立音乐与另类文化创作" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="社区数据概览">
+      <div class="stat"><b>12.8万</b><span>月度访问者</span></div>
+      <div class="stat"><b>3,400+</b><span>原创投稿作品</span></div>
+      <div class="stat"><b>46</b><span>覆盖城市文化站点</span></div>
+      <div class="stat"><b>2019</b><span>社区创立年份</span></div>
+    </div>
+  </div>
+
+  <!-- SCENE -->
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scene Report</span>
+        <h2 id="sceneTitle">文化现场：另类表达正在发生的地方</h2>
+        <p>从地下livehouse到独立书店，从胶片冲洗店到声音实验空间，free另类持续走访各地真实的另类文化现场，用图文与影像记录那些被主流叙事忽略的角落。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按主题筛选内容">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="music">独立音乐</button>
+          <button class="chip" data-cat="visual">先锋视觉</button>
+          <button class="chip" data-cat="style">另类穿搭</button>
+          <button class="chip" data-cat="city">城市亚文化</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索现场、人物或关键词" aria-label="搜索内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <p class="filter-note" id="filterNote">共展示 8 条文化现场记录，可按主题或关键词快速筛选。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="music" data-keywords="livehouse 独立乐队 声音 演出">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" alt="独立乐队在小剧场舞台上演奏，暖色灯光照亮乐手与观众" loading="lazy" width="700" height="438">
+            <span class="tag">独立音乐</span>
+          </figure>
+          <div class="card-body">
+            <h3>小剧场里的声音实验：独立乐队如何重建现场感</h3>
+            <p>当大型音乐节趋于同质化，一批独立乐队把舞台搬回百人小剧场，用即兴段落和空间声场重新定义“现场”的含义。</p>
+            <div class="card-meta"><span>音乐现场</span><span>2026-11-18</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="128">♡ 128</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="visual" data-keywords="先锋视觉 摄影 动态影像 展览">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=700&q=70" alt="抽象色彩的先锋视觉实验作品，流动的蓝紫色块构成画面主体" loading="lazy" width="700" height="438">
+            <span class="tag">先锋视觉</span>
+          </figure>
+          <div class="card-body">
+            <h3>色彩失控之后：先锋视觉里那些不驯服的画面</h3>
+            <p>三位年轻视觉创作者用失真、叠印和错误美学挑战“正确构图”，在展厅里制造一场关于观看方式的对话。</p>
+            <div class="card-meta"><span>视觉实验</span><span>2026-11-09</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="96">♡ 96</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="style" data-keywords="另类穿搭 复古 二手 改造">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="穿着另类复古穿搭的年轻人在街头行走，衣物由二手单品改造而成" loading="lazy" width="700" height="438">
+            <span class="tag">另类穿搭</span>
+          </figure>
+          <div class="card-body">
+            <h3>二手衣改造工坊：把“别人的旧故事”穿在身上</h3>
+            <p>在快时尚加速的季度循环外，一批改造达人选择拆解旧衣，用补丁、染色和拼接创造只属于个人的着装语言。</p>
+            <div class="card-meta"><span>穿搭文化</span><span>2026-10-28</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="143">♡ 143</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 亚文化 街区 地下空间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="城市老街区夜色中的霓虹招牌与行人剪影，呈现地下文化氛围" loading="lazy" width="700" height="438">
+            <span class="tag">城市亚文化</span>
+          </figure>
+          <div class="card-body">
+            <h3>老城区的第四空间：被忽略的街区如何长出新文化</h3>
+            <p>废弃仓库、临街地下室与旧厂房正在成为城市另类文化的孵化器，我们走访四座城市，记录这些空间的改造脉络。</p>
+            <div class="card-meta"><span>城市观察</span><span>2026-10-15</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="87">♡ 87</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-keywords="独立音乐 声音 磁带 发行">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="独立音乐人现场分享磁带与黑胶唱片，围坐的听众专注聆听" loading="lazy" width="700" height="438">
+            <span class="tag">独立音乐</span>
+          </figure>
+          <div class="card-body">
+            <h3>磁带复兴启示录：独立音乐人为什么重新押注实体发行</h3>
+            <p>限量磁带、手工封套与编号签证，独立音乐人用最原始的媒介对抗算法推荐，让一次购买成为一次真正的相遇。</p>
+            <div class="card-meta"><span>发行观察</span><span>2026-09-30</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="112">♡ 112</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="visual" data-keywords="先锋视觉 摄影 胶片 冲洗">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="胶片冲洗暗房里悬挂的底片与冲洗设备，红光下的工作台" loading="lazy" width="700" height="438">
+            <span class="tag">先锋视觉</span>
+          </figure>
+          <div class="card-body">
+            <h3>暗房不灭：胶片冲洗如何在数字时代守住手感</h3>
+            <p>当拍摄变得即时充足，胶片冲洗的等待反而成为一种仪式感，年轻摄影师在这里重新学习“不确定”的美学。</p>
+            <div class="card-meta"><span>摄影实践</span><span>2026-09-12</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="78">♡ 78</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市亚文化 书店 交流 社区">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="独立书店内景，木质书架上摆满小众出版物，读者在灯下翻阅" loading="lazy" width="700" height="438">
+            <span class="tag">城市亚文化</span>
+          </figure>
+          <div class="card-body">
+            <h3>独立书店夜谈：小众出版如何连接一座城市的陌生人</h3>
+            <p>每月一次的夜谈活动让独立书店成为另类思想的交换所，参与者带来自己印的小册子，交换彼此阅读世界的方式。</p>
+            <div class="card-meta"><span>社区连接</span><span>2026-08-26</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="64">♡ 64</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="style" data-keywords="另类穿搭 手工 配饰 态度">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="手工制作的另类配饰特写，金属与布料结合形成独特造型" loading="lazy" width="700" height="438">
+            <span class="tag">另类穿搭</span>
+          </figure>
+          <div class="card-body">
+            <h3>从配饰开始的态度宣言：手工饰品里的微小抵抗</h3>
+            <p>手作首饰、改造胸针与旧物重构的耳饰，成为年轻人表达自我立场最轻量的方式，也是另类文化的日常入口。</p>
+            <div class="card-meta"><span>手作文化</span><span>2026-08-08</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="55">♡ 55</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyHint">没有找到匹配的内容，试试换个关键词，或点击“全部”查看所有现场记录。</p>
+    </div>
+  </section>
+
+  <!-- EDITORIAL SPLIT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70"
+             alt="几位年轻人围坐在工作台前讨论独立出版物排版，桌面散落着纸张与色卡" loading="lazy" width="800" height="640">
+      </figure>
+      <div>
+        <span class="kicker">About Free Alternative</span>
+        <h2 id="aboutTitle" style="color:var(--brand);margin:.2rem 0 .8rem">free另类在做一件什么的事</h2>
+        <p>我们相信，另类不是一种刻意标榜的姿态，而是对“只有一种正确答案”的持续疑问。free另类以编辑部的形式运作，把分散在城市各处的创作现场、独立声音与个人故事整理成可被检索、可被讨论的内容资产。</p>
+        <h3>我们不追热点，只追真实的动机</h3>
+        <p>每一篇现场记录都来自实地走访与面对面交流。我们关心创作为什么发生、为谁发生，以及它在日常里留下了什么痕迹。</p>
+        <h3>我们提供的不是标签，而是坐标</h3>
+        <p>另类文化常被压缩成几个流行词。free另类试图把它们重新展开，让读者看到具体的空间、具体的人与具体的方法论。</p>
+        <ul>
+          <li>每月更新超过 40 篇文化现场与人物访谈</li>
+          <li>与 46 个城市站点保持长期内容合作</li>
+          <li>开放投稿通道，接受文字、影像与音频作品</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">表达者：来自社区的真实声音</h2>
+        <p>他们分散在不同城市，做着不同的事，却在同一个问题上相遇——如何在趋同的环境里保留自己的声音。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <blockquote>“我不想被归类成某种风格，另类对我来说是一种持续提问的习惯。被贴上标签的那一刻，创作就开始偷懒了。”</blockquote>
+          <div class="who"><span class="avatar">周</span><span>周野 · 独立乐队主创</span></div>
+          <div class="voice-actions">
+            <button class="vmini vlike" data-count="64">♡ 64</button>
+          </div>
+        </article>
+        <article class="voice">
+          <blockquote>“暗房里的那几分钟，是我一周中最安静的时候。结果不可控，但那种不确定反而让我更诚实。”</blockquote>
+          <div class="who"><span class="avatar">林</span><span>林岚 · 胶片摄影师</span></div>
+          <div class="voice-actions">
+            <button class="vmini vlike" data-count="51">♡ 51</button>
+          </div>
+        </article>
+        <article class="voice">
+          <blockquote>“旧衣改造不是省钱，是把一件衣服的时间重新拉长。穿上它，等于把一段故事继续写下去。”</blockquote>
+          <div class="who"><span class="avatar">苏</span><span>苏木 · 手作服饰设计师</span></div>
+          <div class="voice-actions">
+            <button class="vmini vlike" data-count="73">♡ 73</button>
+          </div>
+        </article>
+        <article class="voice">
+          <blockquote>“独立书店最珍贵的不是书，是那些愿意坐下来聊半小时的人。另类文化需要这样的慢空间。”</blockquote>
+          <div class="who"><span class="avatar">陈</span><span>陈陌 · 独立书店主理人</span></div>
+          <div class="voice-actions">
+            <button class="vmini vlike" data-count="42">♡ 42</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Knowledge Map</span>
+        <h2 id="topicsTitle">知识地图：理解另类文化的四个切入角度</h2>
+        <p>另类文化并不是一个封闭的概念。我们把它拆成四个可进入的角度，帮助新读者建立自己的理解框架。</p>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <h3>声音与现场</h3>
+          <p>从livehouse到声音装置，独立音乐与实验声响构成了另类文化最直接的表达通道。它强调在场、即兴与人与空间的共振，而非标准化的播放列表。</p>
+        </article>
+        <article class="topic">
+          <h3>视觉与影像</h3>
+          <p>先锋视觉偏爱过程、错误与材料本身。它不追求干净利落的成品感，而把拼贴、失真、手工痕迹当作叙事的一部分。</p>
+        </article>
+        <article class="topic">
+          <h3>衣着与身体</h3>
+          <p>另类穿搭是对“应该穿什么”的温和反驳。二手改造、手工配饰与去性别化的剪裁，让身体成为观点最直观的延伸。</p>
+        </article>
+        <article class="topic">
+          <h3>城市与社区</h3>
+          <p>另类文化总要落地在具体空间里。仓库、地下室、旧书店与共享工作室共同构成了它的日常基础设施，也是人与人相遇的场所。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Join Us</span>
+        <h2 id="joinTitle">加入指南：成为 free另类 的创作者</h2>
+        <p>我们欢迎任何认真对待创作的人。不需要完整履历，也不需要流量背书，只需要一个真实的动机和一份愿意被讨论的诚意。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>提交作品线索</h3>
+          <p>把你想记录的空间、人物或作品整理成一页简介，说明它为什么值得被看见。我们会在五个工作日内回复。</p>
+        </article>
+        <article class="step">
+          <h3>编辑沟通与打磨</h3>
+          <p>编辑团队与你一起梳理论述逻辑和影像节奏，尽可能保留你的原始语气，而不是改写成一套腔调。</p>
+        </article>
+        <article class="step">
+          <h3>发布与持续跟进</h3>
+          <p>内容上线后，我们会协助整理标签与检索信息，并在合适的节点做二次选题跟进，让线索被持续开发。</p>
+        </article>
+        <article class="step">
+          <h3>参与线下共建</h3>
+          <p>成为长期贡献者后，可参与城市站点的夜谈、放映与工作坊，与不同领域的创作者交换方法。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于内容定位、投稿流程与合作方式的集中说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>free另类的内容和普通的“文艺资讯”有什么区别？</summary>
+          <p>我们不把内容做成活动通知，而是围绕“为什么发生”展开。每篇内容都力求提供动机、现场细节与方法论，读者读完应该能理解一个文化现象背后的逻辑，而不只是知道某一天有某场活动。</p>
+        </details>
+        <details>
+          <summary>投稿需要具备专业背景吗？</summary>
+          <p>不需要。我们更看重你与线索之间的真实关系，以及你观察的视角是否具体。文字表达可以在编辑沟通中一起打磨，但一手经验无法替代。</p>
+        </details>
+        <details>
+          <summary>影像作品的画幅和时长有要求吗？</summary>
+          <p>没有强制标准。图文、短视频、音频访谈与动态影像都可以，建议先提供完整作品或片段链接，方便编辑判断叙事节奏与呈现方式。</p>
+        </details>
+        <details>
+          <summary>为什么另类文化值得被持续记录？</summary>
+          <p>因为另类实践往往依赖小而临时的空间与人群，它们的消失速度比流行文化快得多。持续记录能让这些方法被后来者看到，也让一座城市的文化记忆不至于稀疏。</p>
+        </details>
+        <details>
+          <summary>如何与 free另类 进行城市站点合作？</summary>
+          <p>如果你正在经营独立空间、书店或小型演出场地，可以来信说明空间属性、日常活动与希望被记录的方向，我们会评估是否建立长期内容合作。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅 free另类 月度文化信</h2>
+          <p>每月一封，整理本月最值得回看的另类文化现场、独立发行与城市事件，不做碎片推送，只留值得慢慢读的内容。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm">
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" style="width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block"></span>free另类</div>
+        <p style="font-size:.88rem;margin:.6rem 0 0">记录另类文化现场、独立创作与非主流生活方式，让不被归类的表达被看见。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#scene">文化现场</a></li>
+          <li><a href="#voices">表达者访谈</a></li>
+          <li><a href="#topics">知识地图</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">创作者投稿</a></li>
+          <li><a href="#join">城市站点合作</a></li>
+          <li><a href="#join">线下工作坊</a></li>
+          <li><a href="#top">月度文化信</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>编辑邮箱：hello@freealt.example</li>
+          <li>合作咨询：press@freealt.example</li>
+          <li>内容更新：更新于 2026 年 12 月</li>
+          <li>版权归 free另类 所有</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019—2026 free另类 · 另类独立文化社区</span>
+      <span>本页内容为 free另类 文化观察栏目原创整理</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.textContent + ' ' + (card.dataset.keywords||'')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    filterNote.textContent = '共展示 ' + shown + ' 条文化现场记录' + (kw ? '，搜索词：“' + searchInput.value.trim() + '”' : '') + '。';
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('#cardGrid .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+    });
+  });
+  document.querySelectorAll('#cardGrid .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 表达者点赞 */
+  document.querySelectorAll('.vlike').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+    });
+  });
+
+  /* 订阅反馈 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，我们会把下一期文化信发送到你的邮箱。';
+    document.getElementById('subEmail').value = '';
+    showToast('已订阅 free另类 月度文化信');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航滚动高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "free另类",
+  "alternateName": "FREE ALTERNATIVE",
+  "url": "https://freealt.example/",
+  "description": "free另类是一个关于另类独立文化、非主流生活方式与青年自我表达的线上社区。",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "knowsAbout": ["另类文化", "独立音乐", "先锋视觉", "另类穿搭", "城市亚文化"],
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "free另类",
+  "url": "https://freealt.example/",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type": "Organization", "name": "free另类"},
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://freealt.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
